@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T08:59:28.198Z",
+  "generated_at": "2026-11-29T13:10:18.836Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1774,6 +1774,19 @@
       "last_pushed_at": "2026-11-28T08:59:27.617Z",
       "language": "python",
       "lines": 32
+    },
+    "problem:260": {
+      "kind": "problem",
+      "id": "260",
+      "title": "Calculate Expected Calibration Error (ECE)",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/260",
+      "path": "problems/0260-calculate-expected-calibration-error-ece",
+      "first_solved_at": "2026-11-29T13:10:18.138Z",
+      "last_pushed_at": "2026-11-29T13:10:18.138Z",
+      "language": "python",
+      "lines": 51
     }
   }
 }
