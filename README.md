@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**145** solved · 108 problems · 0 labs · 36 math · 1 intuition
+**146** solved · 108 problems · 0 labs · 36 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -166,6 +166,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Everyone is far away](https://www.deep-ml.com/intuition/everyone-is-far-away) | easy | 2026-12-01 | [solution](intuition/everyone-is-far-away-everyone-is-far-away) |
 | [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-01 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
 
 ---
