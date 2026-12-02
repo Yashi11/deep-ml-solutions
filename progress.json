@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:46:39.645Z",
+  "generated_at": "2026-12-02T11:48:07.439Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1848,6 +1848,19 @@
       "path": "math/0091-lda-and-qda-derived-from-bayes-theorem",
       "first_solved_at": "2026-12-01T15:46:38.560Z",
       "last_pushed_at": "2026-12-01T15:46:38.560Z"
+    },
+    "intuition:math-or-memory": {
+      "kind": "intuition",
+      "id": "math-or-memory",
+      "title": "Is it the math or the memory?",
+      "difficulty": "easy",
+      "category": "Graphs, noise and speed",
+      "url": "https://www.deep-ml.com/intuition/math-or-memory",
+      "path": "intuition/math-or-memory-is-it-the-math-or-the-memory",
+      "first_solved_at": "2026-12-02T11:48:06.037Z",
+      "last_pushed_at": "2026-12-02T11:48:06.037Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
