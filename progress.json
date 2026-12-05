@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:06:57.990Z",
+  "generated_at": "2026-12-05T13:10:28.866Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1896,6 +1896,17 @@
       "last_pushed_at": "2026-12-03T16:06:57.035Z",
       "language": "python",
       "lines": 23
+    },
+    "math:64": {
+      "kind": "math",
+      "id": "64",
+      "title": "Roofline: Time is the Max of Bytes/BW and FLOPs/Peak",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/64",
+      "path": "math/0064-roofline-time-is-the-max-of-bytes-bw-and-flops-peak",
+      "first_solved_at": "2026-12-05T13:10:27.452Z",
+      "last_pushed_at": "2026-12-05T13:10:27.452Z"
     }
   }
 }
