@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:10:28.866Z",
+  "generated_at": "2026-12-05T13:22:57.316Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1907,6 +1907,19 @@
       "path": "math/0064-roofline-time-is-the-max-of-bytes-bw-and-flops-peak",
       "first_solved_at": "2026-12-05T13:10:27.452Z",
       "last_pushed_at": "2026-12-05T13:10:27.452Z"
+    },
+    "problem:414": {
+      "kind": "problem",
+      "id": "414",
+      "title": "Compute Arithmetic Intensity and Classify Bottleneck",
+      "difficulty": "easy",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/414",
+      "path": "problems/0414-compute-arithmetic-intensity-and-classify-bottleneck",
+      "first_solved_at": "2026-12-05T13:22:55.644Z",
+      "last_pushed_at": "2026-12-05T13:22:55.644Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
