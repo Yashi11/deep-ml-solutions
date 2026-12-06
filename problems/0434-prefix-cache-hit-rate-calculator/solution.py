@@ -14,20 +14,19 @@ def prefix_cache_hit_rate(prompts: list, cache: list) -> dict:
     # Your code here
     total_tokens = 0
     cache_tokens = 0
+
     for prompt in prompts:
         total_tokens +=len(prompt)
-        i = 0
+        longest_match = 0
         final_tokens = 0
-        for cache_i in cache:
-            tmp_tokens = 0
-            for i in range(min(len(prompt),len(cache_i))):
-                if prompt[i] == cache_i[i]:
-                    tmp_tokens +=1
-                else:
-                    tmp_tokens = 0
-                    break
-            final_tokens = max(final_tokens,tmp_tokens)
-        cache_tokens += final_tokens
-    hit_rate = cache_tokens/total_tokens
+        for cached_prefix in cache:
+            prefix_len = len(cached_prefix)
+            if (prefix_len <=len(prompt) and prompt[:prefix_len]==cached_prefix):
+                longest_match = max(longest_match,prefix_len)
+        cache_tokens += longest_match
+    if total_tokens==0:
+        hit_rate = 0.0
+    else:
+        hit_rate = cache_tokens/total_tokens
     return {'hit_rate': np.round(hit_rate,4), 'cached_tokens': cache_tokens, 'total_tokens': total_tokens}
 
