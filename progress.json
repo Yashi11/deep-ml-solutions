@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:04:47.614Z",
+  "generated_at": "2026-12-06T17:13:21.625Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2033,6 +2033,17 @@
       "path": "math/0065-speculative-speedup-as-a-geometric-series",
       "first_solved_at": "2026-12-06T17:04:46.978Z",
       "last_pushed_at": "2026-12-06T17:04:46.978Z"
+    },
+    "math:162": {
+      "kind": "math",
+      "id": "162",
+      "title": "Little's Law: Concurrency, Throughput and Latency",
+      "difficulty": "easy",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/162",
+      "path": "math/0162-little-s-law-concurrency-throughput-and-latency",
+      "first_solved_at": "2026-12-06T17:13:20.987Z",
+      "last_pushed_at": "2026-12-06T17:13:20.987Z"
     }
   }
 }
