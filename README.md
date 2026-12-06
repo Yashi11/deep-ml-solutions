@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**161** solved · 115 problems · 0 labs · 42 math · 4 intuition
+**162** solved · 115 problems · 0 labs · 42 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -182,6 +182,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Don’t redo the work](https://www.deep-ml.com/intuition/dont-redo-the-work) | easy | 2026-12-06 | [solution](intuition/dont-redo-the-work-don-t-redo-the-work) |
 | [Everyone is far away](https://www.deep-ml.com/intuition/everyone-is-far-away) | easy | 2026-12-01 | [solution](intuition/everyone-is-far-away-everyone-is-far-away) |
 | [Is it the math or the memory?](https://www.deep-ml.com/intuition/math-or-memory) | easy | 2026-12-02 | [solution](intuition/math-or-memory-is-it-the-math-or-the-memory) |
+| [Let the intern draft](https://www.deep-ml.com/intuition/let-the-intern-draft) | easy | 2026-12-06 | [solution](intuition/let-the-intern-draft-let-the-intern-draft) |
 | [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-01 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
 
 ---
