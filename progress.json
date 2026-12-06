@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:58:14.521Z",
+  "generated_at": "2026-12-06T17:04:47.614Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2022,6 +2022,17 @@
       "last_pushed_at": "2026-12-06T16:58:13.850Z",
       "language": "python",
       "lines": 15
+    },
+    "math:65": {
+      "kind": "math",
+      "id": "65",
+      "title": "Speculative Speedup as a Geometric Series",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/65",
+      "path": "math/0065-speculative-speedup-as-a-geometric-series",
+      "first_solved_at": "2026-12-06T17:04:46.978Z",
+      "last_pushed_at": "2026-12-06T17:04:46.978Z"
     }
   }
 }
