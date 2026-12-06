@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:24:13.754Z",
+  "generated_at": "2026-12-06T14:48:47.827Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1970,6 +1970,19 @@
       "path": "math/0068-prefix-cache-hit-rate-and-ttft",
       "first_solved_at": "2026-12-06T14:24:13.010Z",
       "last_pushed_at": "2026-12-06T14:24:13.010Z"
+    },
+    "problem:376": {
+      "kind": "problem",
+      "id": "376",
+      "title": "KV Cache for Efficient Autoregressive Attention",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/376",
+      "path": "problems/0376-kv-cache-for-efficient-autoregressive-attention",
+      "first_solved_at": "2026-12-06T14:48:46.854Z",
+      "last_pushed_at": "2026-12-06T14:48:46.854Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }
