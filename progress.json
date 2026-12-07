@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:39:34.336Z",
+  "generated_at": "2026-12-07T11:54:43.827Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2055,6 +2055,17 @@
       "path": "math/0163-tail-latency-percentiles-fan-out-and-why-the-mean-lies",
       "first_solved_at": "2026-12-07T11:39:33.259Z",
       "last_pushed_at": "2026-12-07T11:39:33.259Z"
+    },
+    "math:172": {
+      "kind": "math",
+      "id": "172",
+      "title": "The GPU Memory Hierarchy and the Decode Latency Floor",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/172",
+      "path": "math/0172-the-gpu-memory-hierarchy-and-the-decode-latency-floor",
+      "first_solved_at": "2026-12-07T11:54:42.980Z",
+      "last_pushed_at": "2026-12-07T11:54:42.980Z"
     }
   }
 }
