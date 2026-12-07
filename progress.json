@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:54:43.827Z",
+  "generated_at": "2026-12-07T12:20:19.773Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2066,6 +2066,17 @@
       "path": "math/0172-the-gpu-memory-hierarchy-and-the-decode-latency-floor",
       "first_solved_at": "2026-12-07T11:54:42.980Z",
       "last_pushed_at": "2026-12-07T11:54:42.980Z"
+    },
+    "math:143": {
+      "kind": "math",
+      "id": "143",
+      "title": "Tokens at Matched Accuracy",
+      "difficulty": "easy",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/143",
+      "path": "math/0143-tokens-at-matched-accuracy",
+      "first_solved_at": "2026-12-07T12:20:18.513Z",
+      "last_pushed_at": "2026-12-07T12:20:18.513Z"
     }
   }
 }
