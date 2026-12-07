@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:32:06.052Z",
+  "generated_at": "2026-12-07T13:45:54.185Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2099,6 +2099,17 @@
       "path": "math/0170-cold-starts-timeline-weight-loading-and-scale-up-headroom",
       "first_solved_at": "2026-12-07T13:32:04.321Z",
       "last_pushed_at": "2026-12-07T13:32:04.321Z"
+    },
+    "math:604": {
+      "kind": "math",
+      "id": "604",
+      "title": "The KV Cache in Numbers: 800 KB per Token and How Many Requests Fit",
+      "difficulty": "easy",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/604",
+      "path": "math/0604-the-kv-cache-in-numbers-800-kb-per-token-and-how-many-requests-fit",
+      "first_solved_at": "2026-12-07T13:45:52.750Z",
+      "last_pushed_at": "2026-12-07T13:45:52.750Z"
     }
   }
 }

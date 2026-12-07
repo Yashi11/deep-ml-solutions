@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**169** solved · 115 problems · 0 labs · 49 math · 5 intuition
+**170** solved · 115 problems · 0 labs · 50 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -144,6 +144,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Precision and Recall at a Threshold](https://www.deep-ml.com/math-problems/127) | easy | 2026-11-28 | [solution](math/0127-precision-and-recall-at-a-threshold) |
 | [Prefix-Cache Hit Rate and TTFT](https://www.deep-ml.com/math-problems/68) | easy | 2026-12-06 | [solution](math/0068-prefix-cache-hit-rate-and-ttft) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-11-22 | [solution](math/0019-probability-fundamentals) |
+| [The KV Cache in Numbers: 800 KB per Token and How Many Requests Fit](https://www.deep-ml.com/math-problems/604) | easy | 2026-12-07 | [solution](math/0604-the-kv-cache-in-numbers-800-kb-per-token-and-how-many-requests-fit) |
 | [Tokens at Matched Accuracy](https://www.deep-ml.com/math-problems/143) | easy | 2026-12-07 | [solution](math/0143-tokens-at-matched-accuracy) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-11-04 | [solution](math/0007-vector-operations) |
 | [Why Minibatches: Gradient Variance vs Batch Size](https://www.deep-ml.com/math-problems/130) | easy | 2026-11-20 | [solution](math/0130-why-minibatches-gradient-variance-vs-batch-size) |
