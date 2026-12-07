@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:20:19.773Z",
+  "generated_at": "2026-12-07T12:59:57.579Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2077,6 +2077,17 @@
       "path": "math/0143-tokens-at-matched-accuracy",
       "first_solved_at": "2026-12-07T12:20:18.513Z",
       "last_pushed_at": "2026-12-07T12:20:18.513Z"
+    },
+    "math:169": {
+      "kind": "math",
+      "id": "169",
+      "title": "Cost per Million Tokens and the Break-Even Point",
+      "difficulty": "easy",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/169",
+      "path": "math/0169-cost-per-million-tokens-and-the-break-even-point",
+      "first_solved_at": "2026-12-07T12:59:56.728Z",
+      "last_pushed_at": "2026-12-07T12:59:56.728Z"
     }
   }
 }
