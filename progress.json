@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:50:45.298Z",
+  "generated_at": "2026-12-08T15:55:34.461Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2175,6 +2175,19 @@
       "last_pushed_at": "2026-12-08T15:50:44.584Z",
       "language": "python",
       "lines": 32
+    },
+    "problem:421": {
+      "kind": "problem",
+      "id": "421",
+      "title": "GPU Ops:Byte Ratio Calculation from Spec Sheet",
+      "difficulty": "easy",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/421",
+      "path": "problems/0421-gpu-ops-byte-ratio-calculation-from-spec-sheet",
+      "first_solved_at": "2026-12-08T15:55:33.717Z",
+      "last_pushed_at": "2026-12-08T15:55:33.717Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
