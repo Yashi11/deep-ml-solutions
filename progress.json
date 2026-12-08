@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:34:57.343Z",
+  "generated_at": "2026-12-08T14:45:10.501Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2136,6 +2136,19 @@
       "last_pushed_at": "2026-12-08T14:34:56.614Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:1032": {
+      "kind": "problem",
+      "id": "1032",
+      "title": "Tokens-per-Second Throughput from Inference Intervals",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1032",
+      "path": "problems/1032-tokens-per-second-throughput-from-inference-intervals",
+      "first_solved_at": "2026-12-08T14:45:09.324Z",
+      "last_pushed_at": "2026-12-08T14:45:09.324Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
