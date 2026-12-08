@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:45:54.185Z",
+  "generated_at": "2026-12-08T14:30:45.656Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2110,6 +2110,19 @@
       "path": "math/0604-the-kv-cache-in-numbers-800-kb-per-token-and-how-many-requests-fit",
       "first_solved_at": "2026-12-07T13:45:52.750Z",
       "last_pushed_at": "2026-12-07T13:45:52.750Z"
+    },
+    "problem:413": {
+      "kind": "problem",
+      "id": "413",
+      "title": "End-to-End Latency Decomposition",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/413",
+      "path": "problems/0413-end-to-end-latency-decomposition",
+      "first_solved_at": "2026-12-08T14:30:44.907Z",
+      "last_pushed_at": "2026-12-08T14:30:44.907Z",
+      "language": "python",
+      "lines": 39
     }
   }
 }
