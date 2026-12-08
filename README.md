@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**176** solved · 121 problems · 0 labs · 50 math · 5 intuition
+**177** solved · 122 problems · 0 labs · 50 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -44,6 +44,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix Determinant & Trace](https://www.deep-ml.com/problems/195) | easy | 2026-11-14 | [solution](problems/0195-matrix-determinant-trace) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-11-07 | [solution](problems/0001-matrix-vector-dot-product) |
 | [One-Hot Encoding of Nominal Values](https://www.deep-ml.com/problems/34) | easy | 2026-11-21 | [solution](problems/0034-one-hot-encoding-of-nominal-values) |
+| [Per-Token Decode Latency from Memory Bandwidth](https://www.deep-ml.com/problems/1214) | easy | 2026-12-08 | [solution](problems/1214-per-token-decode-latency-from-memory-bandwidth) |
 | [Phi Transformation for Polynomial Features](https://www.deep-ml.com/problems/84) | easy | 2026-11-14 | [solution](problems/0084-phi-transformation-for-polynomial-features) |
 | [Prefix Cache Hit Rate Calculator](https://www.deep-ml.com/problems/434) | easy | 2026-12-06 | [solution](problems/0434-prefix-cache-hit-rate-calculator) |
 | [Random Rotation Matrix and a Rotation Layer](https://www.deep-ml.com/problems/1190) | easy | 2026-11-15 | [solution](problems/1190-random-rotation-matrix-and-a-rotation-layer) |
