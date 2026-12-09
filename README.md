@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**179** solved · 123 problems · 0 labs · 51 math · 5 intuition
+**180** solved · 123 problems · 0 labs · 52 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -160,6 +160,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [AUC as the Probability of Ranking a Positive Above a Negative](https://www.deep-ml.com/math-problems/128) | medium | 2026-11-28 | [solution](math/0128-auc-as-the-probability-of-ranking-a-positive-above-a-negative) |
 | [Bayesian Linear Regression: Posterior and Posterior Predictive](https://www.deep-ml.com/math-problems/454) | medium | 2026-11-20 | [solution](math/0454-bayesian-linear-regression-posterior-and-posterior-predictive) |
 | [Bias–Variance Decomposition](https://www.deep-ml.com/math-problems/39) | medium | 2026-11-23 | [solution](math/0039-bias-variance-decomposition) |
+| [Choosing the KV Block Size: Fragmentation, Sharing and Swap Transfers](https://www.deep-ml.com/math-problems/606) | medium | 2026-12-09 | [solution](math/0606-choosing-the-kv-block-size-fragmentation-sharing-and-swap-transfers) |
 | [Coefficient Standard Errors, t-Statistics, and p-Values](https://www.deep-ml.com/math-problems/75) | medium | 2026-11-26 | [solution](math/0075-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Cold Starts: Timeline, Weight Loading and Scale-Up Headroom](https://www.deep-ml.com/math-problems/170) | medium | 2026-12-07 | [solution](math/0170-cold-starts-timeline-weight-loading-and-scale-up-headroom) |
 | [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-11-23 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |

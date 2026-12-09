@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:34:02.197Z",
+  "generated_at": "2026-12-09T15:52:13.363Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2225,6 +2225,17 @@
       "path": "math/0171-disaggregation-and-chunked-prefill-the-scheduling-arithmetic",
       "first_solved_at": "2026-12-09T15:34:01.158Z",
       "last_pushed_at": "2026-12-09T15:34:01.158Z"
+    },
+    "math:606": {
+      "kind": "math",
+      "id": "606",
+      "title": "Choosing the KV Block Size: Fragmentation, Sharing and Swap Transfers",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/606",
+      "path": "math/0606-choosing-the-kv-block-size-fragmentation-sharing-and-swap-transfers",
+      "first_solved_at": "2026-12-09T15:52:12.163Z",
+      "last_pushed_at": "2026-12-09T15:52:12.163Z"
     }
   }
 }
