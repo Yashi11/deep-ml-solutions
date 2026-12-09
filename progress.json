@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:04:09.781Z",
+  "generated_at": "2026-12-09T15:34:02.197Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2214,6 +2214,17 @@
       "last_pushed_at": "2026-12-08T16:04:08.867Z",
       "language": "python",
       "lines": 12
+    },
+    "math:171": {
+      "kind": "math",
+      "id": "171",
+      "title": "Disaggregation and Chunked Prefill: The Scheduling Arithmetic",
+      "difficulty": "hard",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/171",
+      "path": "math/0171-disaggregation-and-chunked-prefill-the-scheduling-arithmetic",
+      "first_solved_at": "2026-12-09T15:34:01.158Z",
+      "last_pushed_at": "2026-12-09T15:34:01.158Z"
     }
   }
 }
