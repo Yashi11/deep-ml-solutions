@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:13:12.828Z",
+  "generated_at": "2026-12-10T18:49:45.675Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2247,6 +2247,19 @@
       "path": "math/0605-memory-saved-by-sharing-kv-blocks-parallel-sampling-and-beam-search",
       "first_solved_at": "2026-12-09T16:13:12.081Z",
       "last_pushed_at": "2026-12-09T16:13:12.081Z"
+    },
+    "problem:1011": {
+      "kind": "problem",
+      "id": "1011",
+      "title": "Pre-allocated Sliding KV Cache Update",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1011",
+      "path": "problems/1011-pre-allocated-sliding-kv-cache-update",
+      "first_solved_at": "2026-12-10T18:49:44.680Z",
+      "last_pushed_at": "2026-12-10T18:49:44.680Z",
+      "language": "python",
+      "lines": 65
     }
   }
 }
