@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:07:04.304Z",
+  "generated_at": "2026-12-15T16:53:02.046Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2286,6 +2286,19 @@
       "last_pushed_at": "2026-12-14T15:07:02.632Z",
       "language": "python",
       "lines": 38
+    },
+    "problem:493": {
+      "kind": "problem",
+      "id": "493",
+      "title": "Building a Virtual Memory System for KV Cache",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/493",
+      "path": "problems/0493-building-a-virtual-memory-system-for-kv-cache",
+      "first_solved_at": "2026-12-15T16:52:59.810Z",
+      "last_pushed_at": "2026-12-15T16:52:59.810Z",
+      "language": "python",
+      "lines": 102
     }
   }
 }
