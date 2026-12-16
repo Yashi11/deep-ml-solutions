@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:53:02.046Z",
+  "generated_at": "2026-12-16T07:40:40.197Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2299,6 +2299,19 @@
       "last_pushed_at": "2026-12-15T16:52:59.810Z",
       "language": "python",
       "lines": 102
+    },
+    "problem:494": {
+      "kind": "problem",
+      "id": "494",
+      "title": "Copy-on-Write Memory Sharing for LLM Sampling",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/494",
+      "path": "problems/0494-copy-on-write-memory-sharing-for-llm-sampling",
+      "first_solved_at": "2026-12-16T07:40:39.184Z",
+      "last_pushed_at": "2026-12-16T07:40:39.184Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
