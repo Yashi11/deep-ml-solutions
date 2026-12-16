@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:40:40.197Z",
+  "generated_at": "2026-12-16T08:00:48.175Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2312,6 +2312,19 @@
       "last_pushed_at": "2026-12-16T07:40:39.184Z",
       "language": "python",
       "lines": 36
+    },
+    "problem:497": {
+      "kind": "problem",
+      "id": "497",
+      "title": "Preemption Strategies: Swapping vs Recomputation",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/497",
+      "path": "problems/0497-preemption-strategies-swapping-vs-recomputation",
+      "first_solved_at": "2026-12-16T08:00:47.215Z",
+      "last_pushed_at": "2026-12-16T08:00:47.215Z",
+      "language": "python",
+      "lines": 46
     }
   }
 }
