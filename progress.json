@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:00:48.175Z",
+  "generated_at": "2026-12-17T14:53:58.306Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2325,6 +2325,17 @@
       "last_pushed_at": "2026-12-16T08:00:47.215Z",
       "language": "python",
       "lines": 46
+    },
+    "math:168": {
+      "kind": "math",
+      "id": "168",
+      "title": "Speculative Decoding: Expected Accepted Tokens and Speedup",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/168",
+      "path": "math/0168-speculative-decoding-expected-accepted-tokens-and-speedup",
+      "first_solved_at": "2026-12-17T14:53:57.193Z",
+      "last_pushed_at": "2026-12-17T14:53:57.193Z"
     }
   }
 }
