@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:53:58.306Z",
+  "generated_at": "2026-12-17T17:16:51.278Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2336,6 +2336,19 @@
       "path": "math/0168-speculative-decoding-expected-accepted-tokens-and-speedup",
       "first_solved_at": "2026-12-17T14:53:57.193Z",
       "last_pushed_at": "2026-12-17T14:53:57.193Z"
+    },
+    "problem:82": {
+      "kind": "problem",
+      "id": "82",
+      "title": "Grayscale Image Contrast Calculator",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/82",
+      "path": "problems/0082-grayscale-image-contrast-calculator",
+      "first_solved_at": "2026-12-17T17:16:50.332Z",
+      "last_pushed_at": "2026-12-17T17:16:50.332Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
