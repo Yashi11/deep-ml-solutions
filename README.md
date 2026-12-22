@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**192** solved · 133 problems · 0 labs · 54 math · 5 intuition
+**193** solved · 134 problems · 0 labs · 54 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -100,6 +100,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Derivative of Cross-Entropy Loss w.r.t. Logits](https://www.deep-ml.com/problems/220) | medium | 2026-11-27 | [solution](problems/0220-derivative-of-cross-entropy-loss-w-r-t-logits) |
 | [Derivative of Softmax](https://www.deep-ml.com/problems/219) | medium | 2026-11-27 | [solution](problems/0219-derivative-of-softmax) |
 | [Draft-Target Speculative Decoding Simulation](https://www.deep-ml.com/problems/430) | medium | 2026-12-22 | [solution](problems/0430-draft-target-speculative-decoding-simulation) |
+| [EAGLE-Style Draft Model from Hidden States](https://www.deep-ml.com/problems/431) | medium | 2026-12-22 | [solution](problems/0431-eagle-style-draft-model-from-hidden-states) |
 | [Elastic Net Regression via Gradient Descent](https://www.deep-ml.com/problems/139) | medium | 2026-11-24 | [solution](problems/0139-elastic-net-regression-via-gradient-descent) |
 | [End-to-End Latency Decomposition](https://www.deep-ml.com/problems/413) | medium | 2026-12-08 | [solution](problems/0413-end-to-end-latency-decomposition) |
 | [Estimate KV Cache Size from Model Config](https://www.deep-ml.com/problems/418) | medium | 2026-12-06 | [solution](problems/0418-estimate-kv-cache-size-from-model-config) |

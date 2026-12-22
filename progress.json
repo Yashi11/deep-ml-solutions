@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:58:23.489Z",
+  "generated_at": "2026-12-22T20:14:56.987Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2388,6 +2388,19 @@
       "last_pushed_at": "2026-12-22T19:58:22.659Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:431": {
+      "kind": "problem",
+      "id": "431",
+      "title": "EAGLE-Style Draft Model from Hidden States",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/431",
+      "path": "problems/0431-eagle-style-draft-model-from-hidden-states",
+      "first_solved_at": "2026-12-22T20:14:56.198Z",
+      "last_pushed_at": "2026-12-22T20:14:56.198Z",
+      "language": "python",
+      "lines": 48
     }
   }
 }
