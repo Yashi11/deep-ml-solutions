@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:16:51.278Z",
+  "generated_at": "2026-12-22T19:13:06.637Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2349,6 +2349,19 @@
       "last_pushed_at": "2026-12-17T17:16:50.332Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:430": {
+      "kind": "problem",
+      "id": "430",
+      "title": "Draft-Target Speculative Decoding Simulation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/430",
+      "path": "problems/0430-draft-target-speculative-decoding-simulation",
+      "first_solved_at": "2026-12-22T19:13:05.795Z",
+      "last_pushed_at": "2026-12-22T19:13:05.795Z",
+      "language": "python",
+      "lines": 51
     }
   }
 }
