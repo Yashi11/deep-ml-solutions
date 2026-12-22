@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**190** solved · 131 problems · 0 labs · 54 math · 5 intuition
+**191** solved · 132 problems · 0 labs · 54 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -136,6 +136,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tokens-per-Second Throughput from Inference Intervals](https://www.deep-ml.com/problems/1032) | medium | 2026-12-08 | [solution](problems/1032-tokens-per-second-throughput-from-inference-intervals) |
 | [Woodbury, Sherman-Morrison and the Determinant Lemma](https://www.deep-ml.com/problems/1774) | medium | 2026-11-13 | [solution](problems/1774-woodbury-sherman-morrison-and-the-determinant-lemma) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-11-27 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
+| [Implement Speculative Decoding Verification](https://www.deep-ml.com/problems/394) | hard | 2026-12-22 | [solution](problems/0394-implement-speculative-decoding-verification) |
 | [Implement the Conjugate Gradient Method for Solving Linear Systems](https://www.deep-ml.com/problems/63) | hard | 2026-11-16 | [solution](problems/0063-implement-the-conjugate-gradient-method-for-solving-linear-systems) |
 | [Implementing PagedAttention: Block-wise Attention Computation](https://www.deep-ml.com/problems/492) | hard | 2026-12-06 | [solution](problems/0492-implementing-pagedattention-block-wise-attention-computation) |
 | [Pre-allocated Sliding KV Cache Update](https://www.deep-ml.com/problems/1011) | hard | 2026-12-10 | [solution](problems/1011-pre-allocated-sliding-kv-cache-update) |
