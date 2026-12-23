@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**194** solved · 135 problems · 0 labs · 54 math · 5 intuition
+**195** solved · 136 problems · 0 labs · 54 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -147,6 +147,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tensor Puzzle: Bucketize Values into Bins](https://www.deep-ml.com/problems/1288) | hard | 2026-11-17 | [solution](problems/1288-tensor-puzzle-bucketize-values-into-bins) |
 | [Train Logistic Regression with Gradient Descent](https://www.deep-ml.com/problems/106) | hard | 2026-11-27 | [solution](problems/0106-train-logistic-regression-with-gradient-descent) |
 | [Train Softmax Regression with Gradient Descent](https://www.deep-ml.com/problems/105) | hard | 2026-11-27 | [solution](problems/0105-train-softmax-regression-with-gradient-descent) |
+| [Tree Speculative Verification](https://www.deep-ml.com/problems/1304) | hard | 2026-12-23 | [solution](problems/1304-tree-speculative-verification) |
 
 ## Math
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:35:49.426Z",
+  "generated_at": "2026-12-23T12:49:28.602Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2414,6 +2414,19 @@
       "last_pushed_at": "2026-12-23T11:35:48.501Z",
       "language": "python",
       "lines": 43
+    },
+    "problem:1304": {
+      "kind": "problem",
+      "id": "1304",
+      "title": "Tree Speculative Verification",
+      "difficulty": "hard",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/1304",
+      "path": "problems/1304-tree-speculative-verification",
+      "first_solved_at": "2026-12-23T12:49:27.808Z",
+      "last_pushed_at": "2026-12-23T12:49:27.808Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
