@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:14:56.987Z",
+  "generated_at": "2026-12-23T11:35:49.426Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2401,6 +2401,19 @@
       "last_pushed_at": "2026-12-22T20:14:56.198Z",
       "language": "python",
       "lines": 48
+    },
+    "problem:432": {
+      "kind": "problem",
+      "id": "432",
+      "title": "N-gram Speculation Dictionary Construction and Lookup",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/432",
+      "path": "problems/0432-n-gram-speculation-dictionary-construction-and-lookup",
+      "first_solved_at": "2026-12-23T11:35:48.501Z",
+      "last_pushed_at": "2026-12-23T11:35:48.501Z",
+      "language": "python",
+      "lines": 43
     }
   }
 }
