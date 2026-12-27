@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:29:36.610Z",
+  "generated_at": "2026-12-27T09:08:33.772Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2464,6 +2464,19 @@
       "path": "math/0304-dspark-confidence-scheduled-variable-length-verification",
       "first_solved_at": "2026-12-27T06:29:34.731Z",
       "last_pushed_at": "2026-12-27T06:29:34.731Z"
+    },
+    "problem:1638": {
+      "kind": "problem",
+      "id": "1638",
+      "title": "DSpark Verification Planner: Global Top-k on Acceptance Confidence",
+      "difficulty": "medium",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/1638",
+      "path": "problems/1638-dspark-verification-planner-global-top-k-on-acceptance-confidence",
+      "first_solved_at": "2026-12-27T09:08:32.940Z",
+      "last_pushed_at": "2026-12-27T09:08:32.940Z",
+      "language": "python",
+      "lines": 64
     }
   }
 }
