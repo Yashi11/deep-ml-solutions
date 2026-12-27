@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:03:54.344Z",
+  "generated_at": "2026-12-27T06:29:36.610Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2453,6 +2453,17 @@
       "last_pushed_at": "2026-12-25T19:03:53.544Z",
       "language": "python",
       "lines": 29
+    },
+    "math:304": {
+      "kind": "math",
+      "id": "304",
+      "title": "DSpark: Confidence-Scheduled Variable-Length Verification",
+      "difficulty": "hard",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/304",
+      "path": "math/0304-dspark-confidence-scheduled-variable-length-verification",
+      "first_solved_at": "2026-12-27T06:29:34.731Z",
+      "last_pushed_at": "2026-12-27T06:29:34.731Z"
     }
   }
 }

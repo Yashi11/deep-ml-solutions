@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**197** solved · 137 problems · 0 labs · 54 math · 6 intuition
+**198** solved · 137 problems · 0 labs · 55 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -206,6 +206,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-11-04 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [Woodbury, Sherman-Morrison and the Matrix Determinant Lemma](https://www.deep-ml.com/math-problems/410) | medium | 2026-11-11 | [solution](math/0410-woodbury-sherman-morrison-and-the-matrix-determinant-lemma) |
 | [Disaggregation and Chunked Prefill: The Scheduling Arithmetic](https://www.deep-ml.com/math-problems/171) | hard | 2026-12-09 | [solution](math/0171-disaggregation-and-chunked-prefill-the-scheduling-arithmetic) |
+| [DSpark: Confidence-Scheduled Variable-Length Verification](https://www.deep-ml.com/math-problems/304) | hard | 2026-12-27 | [solution](math/0304-dspark-confidence-scheduled-variable-length-verification) |
 | [Matrix Decompositions: LU and QR](https://www.deep-ml.com/math-problems/15) | hard | 2026-11-13 | [solution](math/0015-matrix-decompositions-lu-and-qr) |
 | [Ridge vs Lasso: Constraint Geometry and Soft-Thresholding](https://www.deep-ml.com/math-problems/94) | hard | 2026-11-23 | [solution](math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding) |
 
