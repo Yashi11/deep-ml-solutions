@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:32:27.993Z",
+  "generated_at": "2026-12-27T18:37:06.543Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2488,6 +2488,17 @@
       "path": "math/0045-uniform-quantization-scale-and-zero-point",
       "first_solved_at": "2026-12-27T17:32:27.097Z",
       "last_pushed_at": "2026-12-27T17:32:27.097Z"
+    },
+    "math:152": {
+      "kind": "math",
+      "id": "152",
+      "title": "Quantization Noise: Bits, Error Variance and SNR",
+      "difficulty": "medium",
+      "category": "Quantization",
+      "url": "https://www.deep-ml.com/math-problems/152",
+      "path": "math/0152-quantization-noise-bits-error-variance-and-snr",
+      "first_solved_at": "2026-12-27T18:37:05.752Z",
+      "last_pushed_at": "2026-12-27T18:37:05.752Z"
     }
   }
 }
