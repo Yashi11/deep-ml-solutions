@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:32:21.713Z",
+  "generated_at": "2026-12-28T13:33:02.220Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2532,6 +2532,19 @@
       "path": "math/0240-mxfp4-block-quantization-error",
       "first_solved_at": "2026-12-28T13:32:20.856Z",
       "last_pushed_at": "2026-12-28T13:32:20.856Z"
+    },
+    "problem:294": {
+      "kind": "problem",
+      "id": "294",
+      "title": "Implement INT8 Quantization",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/294",
+      "path": "problems/0294-implement-int8-quantization",
+      "first_solved_at": "2026-12-28T13:33:01.460Z",
+      "last_pushed_at": "2026-12-28T13:33:01.460Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
