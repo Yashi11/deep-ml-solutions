@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**207** solved · 141 problems · 0 labs · 60 math · 6 intuition
+**208** solved · 142 problems · 0 labs · 60 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -147,6 +147,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Speculative Decoding Verification](https://www.deep-ml.com/problems/394) | hard | 2026-12-22 | [solution](problems/0394-implement-speculative-decoding-verification) |
 | [Implement the Conjugate Gradient Method for Solving Linear Systems](https://www.deep-ml.com/problems/63) | hard | 2026-11-16 | [solution](problems/0063-implement-the-conjugate-gradient-method-for-solving-linear-systems) |
 | [Implementing PagedAttention: Block-wise Attention Computation](https://www.deep-ml.com/problems/492) | hard | 2026-12-06 | [solution](problems/0492-implementing-pagedattention-block-wise-attention-computation) |
+| [Number Format Precision Comparison (FP16 vs BF16 vs FP8 vs FP4)](https://www.deep-ml.com/problems/428) | hard | 2026-12-28 | [solution](problems/0428-number-format-precision-comparison-fp16-vs-bf16-vs-fp8-vs-fp4) |
 | [Pre-allocated Sliding KV Cache Update](https://www.deep-ml.com/problems/1011) | hard | 2026-12-10 | [solution](problems/1011-pre-allocated-sliding-kv-cache-update) |
 | [QR Decomposition](https://www.deep-ml.com/problems/201) | hard | 2026-11-14 | [solution](problems/0201-qr-decomposition) |
 | [Tensor Puzzle: Bucketize Values into Bins](https://www.deep-ml.com/problems/1288) | hard | 2026-11-17 | [solution](problems/1288-tensor-puzzle-bucketize-values-into-bins) |
