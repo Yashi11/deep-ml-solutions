@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:48:23.017Z",
+  "generated_at": "2026-12-28T11:42:30.261Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2510,6 +2510,17 @@
       "path": "math/0165-floating-point-formats-exponent-mantissa-range-and-resolution",
       "first_solved_at": "2026-12-27T18:48:22.051Z",
       "last_pushed_at": "2026-12-27T18:48:22.051Z"
+    },
+    "math:69": {
+      "kind": "math",
+      "id": "69",
+      "title": "Quantized KV: Scale, Zero-Point, and Extra Bytes",
+      "difficulty": "medium",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/69",
+      "path": "math/0069-quantized-kv-scale-zero-point-and-extra-bytes",
+      "first_solved_at": "2026-12-28T11:42:29.453Z",
+      "last_pushed_at": "2026-12-28T11:42:29.453Z"
     }
   }
 }
