@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:31:58.333Z",
+  "generated_at": "2026-12-28T19:40:31.452Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2606,6 +2606,19 @@
       "path": "math/0175-tts-serving-arithmetic-token-rates-buffers-and-time-to-first-audio",
       "first_solved_at": "2026-12-28T19:31:57.477Z",
       "last_pushed_at": "2026-12-28T19:31:57.477Z"
+    },
+    "problem:444": {
+      "kind": "problem",
+      "id": "444",
+      "title": "ASR Real-Time Factor for Parallel Chunk Transcription",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/444",
+      "path": "problems/0444-asr-real-time-factor-for-parallel-chunk-transcription",
+      "first_solved_at": "2026-12-28T19:40:30.152Z",
+      "last_pushed_at": "2026-12-28T19:40:30.152Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
