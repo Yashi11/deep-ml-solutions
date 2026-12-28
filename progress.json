@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:33:02.220Z",
+  "generated_at": "2026-12-28T13:36:49.989Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2545,6 +2545,19 @@
       "last_pushed_at": "2026-12-28T13:33:01.460Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:1255": {
+      "kind": "problem",
+      "id": "1255",
+      "title": "Quantization Scale Calibration (AbsMax and Percentile)",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1255",
+      "path": "problems/1255-quantization-scale-calibration-absmax-and-percentile",
+      "first_solved_at": "2026-12-28T13:36:49.199Z",
+      "last_pushed_at": "2026-12-28T13:36:49.199Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
