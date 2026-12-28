@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:09:09.686Z",
+  "generated_at": "2026-12-28T19:31:58.333Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2595,6 +2595,17 @@
       "path": "math/0174-asr-serving-arithmetic-real-time-factor-streams-and-parallel-chunks",
       "first_solved_at": "2026-12-28T19:09:08.689Z",
       "last_pushed_at": "2026-12-28T19:09:08.689Z"
+    },
+    "math:175": {
+      "kind": "math",
+      "id": "175",
+      "title": "TTS Serving Arithmetic: Token Rates, Buffers and Time to First Audio",
+      "difficulty": "easy",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/175",
+      "path": "math/0175-tts-serving-arithmetic-token-rates-buffers-and-time-to-first-audio",
+      "first_solved_at": "2026-12-28T19:31:57.477Z",
+      "last_pushed_at": "2026-12-28T19:31:57.477Z"
     }
   }
 }

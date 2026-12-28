@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**209** solved · 142 problems · 0 labs · 61 math · 6 intuition
+**210** solved · 142 problems · 0 labs · 62 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -174,6 +174,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-11-22 | [solution](math/0019-probability-fundamentals) |
 | [The KV Cache in Numbers: 800 KB per Token and How Many Requests Fit](https://www.deep-ml.com/math-problems/604) | easy | 2026-12-07 | [solution](math/0604-the-kv-cache-in-numbers-800-kb-per-token-and-how-many-requests-fit) |
 | [Tokens at Matched Accuracy](https://www.deep-ml.com/math-problems/143) | easy | 2026-12-07 | [solution](math/0143-tokens-at-matched-accuracy) |
+| [TTS Serving Arithmetic: Token Rates, Buffers and Time to First Audio](https://www.deep-ml.com/math-problems/175) | easy | 2026-12-28 | [solution](math/0175-tts-serving-arithmetic-token-rates-buffers-and-time-to-first-audio) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-11-04 | [solution](math/0007-vector-operations) |
 | [Why Minibatches: Gradient Variance vs Batch Size](https://www.deep-ml.com/math-problems/130) | easy | 2026-11-20 | [solution](math/0130-why-minibatches-gradient-variance-vs-batch-size) |
 | [Arithmetic Intensity of Matmul vs Decode Attention](https://www.deep-ml.com/math-problems/63) | medium | 2026-12-03 | [solution](math/0063-arithmetic-intensity-of-matmul-vs-decode-attention) |
