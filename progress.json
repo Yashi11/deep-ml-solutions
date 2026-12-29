@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:40:31.452Z",
+  "generated_at": "2026-12-29T19:45:49.090Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2619,6 +2619,19 @@
       "last_pushed_at": "2026-12-28T19:40:30.152Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:1440": {
+      "kind": "problem",
+      "id": "1440",
+      "title": "Word Error Rate by Edit Distance",
+      "difficulty": "easy",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/1440",
+      "path": "problems/1440-word-error-rate-by-edit-distance",
+      "first_solved_at": "2026-12-29T19:45:48.312Z",
+      "last_pushed_at": "2026-12-29T19:45:48.312Z",
+      "language": "python",
+      "lines": 65
     }
   }
 }
