@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:45:49.090Z",
+  "generated_at": "2026-12-30T19:32:20.187Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -2632,6 +2632,19 @@
       "last_pushed_at": "2026-12-29T19:45:48.312Z",
       "language": "python",
       "lines": 65
+    },
+    "problem:1442": {
+      "kind": "problem",
+      "id": "1442",
+      "title": "Streaming ASR Latency Budget: Chunk Size, Real-Time Factor and Round Trip",
+      "difficulty": "easy",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/1442",
+      "path": "problems/1442-streaming-asr-latency-budget-chunk-size-real-time-factor-and-round-trip",
+      "first_solved_at": "2026-12-30T19:32:19.324Z",
+      "last_pushed_at": "2026-12-30T19:32:19.324Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
